@@ -4,19 +4,19 @@
     <remote name="samsung-sm8550-cola2261" fetch="https://github.com/samsung-sm8550-cola2261/" />
     <remote name="samsung-sm8550-LineageOS" fetch="https://github.com/LineageOS/" />
 
-    <project name="android_device_samsung_dm1q" path="device/samsung/dm1q" remote="samsung-sm8550-cola2261" revision="lineage-23.2"/>
-    <project name="android_device_samsung_dm2q" path="device/samsung/dm2q" remote="samsung-sm8550-cola2261" revision="lineage-23.2"/>
-    <project name="android_device_samsung_dm3q" path="device/samsung/dm3q" remote="samsung-sm8550-cola2261" revision="lineage-23.2"/>
-    <project name="android_device_samsung_sm8550-common" path="device/samsung/sm8550-common" remote="samsung-sm8550-cola2261" revision="lineage-23.2"/>
+    <project name="android_device_samsung_dm1q" path="device/samsung/dm1q" remote="samsung-sm8550-cola2261" revision="evox-bka"/>
+    <project name="android_device_samsung_dm2q" path="device/samsung/dm2q" remote="samsung-sm8550-cola2261" revision="evox-bka"/>
+    <project name="android_device_samsung_dm3q" path="device/samsung/dm3q" remote="samsung-sm8550-cola2261" revision="evox-bka"/>
+    <project name="android_device_samsung_sm8550-common" path="device/samsung/sm8550-common" remote="samsung-sm8550-cola2261" revision="evox-bka"/>
 
-    <project name="android_kernel_samsung_sm8550" path="kernel/samsung/sm8550" remote="samsung-sm8550-cola2261" revision="lineage-23.2"/>
-    <project name="android_kernel_samsung_sm8550-devicetrees" path="kernel/samsung/sm8550-devicetrees" remote="samsung-sm8550-cola2261" revision="lineage-23.2"/>
-    <project name="android_kernel_samsung_sm8550-modules" path="kernel/samsung/sm8550-modules" remote="samsung-sm8550-cola2261" revision="lineage-23.2"/>
+    <project name="android_kernel_samsung_sm8550" path="kernel/samsung/sm8550" remote="samsung-sm8550-cola2261" revision="evox-bka"/>
+    <project name="android_kernel_samsung_sm8550-devicetrees" path="kernel/samsung/sm8550-devicetrees" remote="samsung-sm8550-cola2261" revision="evox-bka"/>
+    <project name="android_kernel_samsung_sm8550-modules" path="kernel/samsung/sm8550-modules" remote="samsung-sm8550-cola2261" revision="evox-bka"/>
 
-    <project name="proprietary_vendor_samsung_dm1q" path="vendor/samsung/dm1q" remote="samsung-sm8550-cola2261" revision="lineage-23.2" clone-depth="1"/>
-    <project name="proprietary_vendor_samsung_dm2q" path="vendor/samsung/dm2q" remote="samsung-sm8550-cola2261" revision="lineage-23.2" clone-depth="1"/>
-    <project name="proprietary_vendor_samsung_dm3q" path="vendor/samsung/dm3q" remote="samsung-sm8550-cola2261" revision="lineage-23.2" clone-depth="1"/>
-    <project name="proprietary_vendor_samsung_sm8550-common" path="vendor/samsung/sm8550-common" remote="samsung-sm8550-cola2261" revision="lineage-23.2" clone-depth="1"/>
+    <project name="proprietary_vendor_samsung_dm1q" path="vendor/samsung/dm1q" remote="samsung-sm8550-cola2261" revision="evox-bka" clone-depth="1"/>
+    <project name="proprietary_vendor_samsung_dm2q" path="vendor/samsung/dm2q" remote="samsung-sm8550-cola2261" revision="evox-bka" clone-depth="1"/>
+    <project name="proprietary_vendor_samsung_dm3q" path="vendor/samsung/dm3q" remote="samsung-sm8550-cola2261" revision="evox-bka" clone-depth="1"/>
+    <project name="proprietary_vendor_samsung_sm8550-common" path="vendor/samsung/sm8550-common" remote="samsung-sm8550-cola2261" revision="evox-bka" clone-depth="1"/>
 
     <project name="android_hardware_samsung" path="hardware/samsung" remote="samsung-sm8550-LineageOS" revision="lineage-23.2"/>
 
